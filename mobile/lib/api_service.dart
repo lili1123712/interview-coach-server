@@ -3,7 +3,7 @@ import 'package:http/http.dart' as http;
 
 /// Interview Coach API 服务
 class ApiService {
-  static const String _prodUrl = 'https://interview-coach-api.up.railway.app';
+  static const String _prodUrl = 'https://interview-coach-production-299c.up.railway.app';
   static const String _localUrl = 'http://10.0.2.2:8001';
   static String _baseUrl = _prodUrl;
 
