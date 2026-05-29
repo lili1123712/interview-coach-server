@@ -5,6 +5,13 @@ AI 面试模拟助手 REST API
 
 import json
 import logging
+import os
+import sys
+
+# 确保 uvicorn 从任何目录启动都能找到 server/ 下的模块
+_server_dir = os.path.dirname(os.path.abspath(__file__))
+if _server_dir not in sys.path:
+    sys.path.insert(0, _server_dir)
 
 from fastapi import FastAPI, HTTPException
 from fastapi.middleware.cors import CORSMiddleware
