@@ -4,6 +4,7 @@ __pycache__/
 *.pyc
 node_modules/
 .DS_Store
+start.sh
 start.bat
 deploy.sh
 mobile/build/
@@ -12,3 +13,4 @@ mobile/.packages
 mobile/pubspec.lock
 mobile/.flutter-plugins
 mobile/.flutter-plugins-dependencies
+railway.json
