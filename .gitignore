@@ -1,0 +1,14 @@
+venv/
+.venv/
+__pycache__/
+*.pyc
+node_modules/
+.DS_Store
+start.bat
+deploy.sh
+mobile/build/
+mobile/.dart_tool/
+mobile/.packages
+mobile/pubspec.lock
+mobile/.flutter-plugins
+mobile/.flutter-plugins-dependencies
